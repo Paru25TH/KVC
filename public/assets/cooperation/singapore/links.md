@@ -1,0 +1,1 @@
+https://sites.google.com/kvc.ac.th/ai-training-at-itees-singapore/home?authuser=0

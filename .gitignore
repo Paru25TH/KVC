@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local agents & impeccable tool config
+.agents/
+.claude/
+.cursor/
+.gemini/
+.impeccable/
+
+# large video files
+*.mp4
+public/assets/videos/
+
